@@ -96,6 +96,7 @@ A curated list of AI tools, automations, and resources to help franchise operato
 | [Notion](https://notion.so) | Central franchise wiki | Replaces scattered Google Docs |
 | [Loom](https://loom.com) | Video updates across locations | Reduce all-hands meeting load |
 | [Otter.ai](https://otter.ai) | Meeting transcription | Auto-document every ops call |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - |
 
 ---
 
